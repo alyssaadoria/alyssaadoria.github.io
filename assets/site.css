@@ -105,6 +105,7 @@ footer a { display:inline-flex; align-items:center; min-height:var(--target); }
 .band .pair { display:grid; grid-template-columns:1fr 1fr; gap:var(--s6); }
 .band .pair strong { font-size:var(--fs-3xl); }
 .band .pair span { display:block; margin-top:var(--s2); font-size:var(--fs-sm); line-height:1.45; }
+.band-note { margin:0; font:400 var(--fs-lg)/1.45 var(--display); color:var(--band-ink); }
 .band .pair li { border-top:1px solid color-mix(in srgb, var(--band-ink) 30%, transparent); padding-top:var(--s4); }
 
 /* ===== Journey ===== */
@@ -146,8 +147,8 @@ footer a { display:inline-flex; align-items:center; min-height:var(--target); }
 /* ===== Skills ===== */
 .skills { display:grid; gap:var(--s6); margin-top:var(--s6); }
 .skills h3 { font:700 var(--fs-sm)/1.4 var(--sans); letter-spacing:.04em; margin-bottom:var(--s3); }
-.tags { display:flex; flex-wrap:wrap; gap:var(--s2); }
-.tags li { padding:var(--s2) var(--s4); border:1px solid var(--line); border-radius:var(--pill); background:var(--surface); color:var(--ink); font-size:var(--fs-sm); }
+.tags { display:block; }
+.tags li { padding:var(--s2) 0; border-bottom:1px solid var(--line); color:var(--ink); font-size:var(--fs-body); }
 
 /* ===== Credentials ===== */
 .seals { display:grid; gap:var(--s4); margin-top:var(--s6); }
@@ -180,7 +181,7 @@ footer { padding:var(--s8) 0; font-size:var(--fs-sm); display:flex; flex-wrap:wr
   .menu .btn-ghost { margin-left:var(--s2); }
   .hero { grid-template-columns:1.25fr 1fr; align-items:center; gap:var(--s9); padding:var(--s9) 0; }
   .band { grid-template-columns:1.3fr 1fr; align-items:end; padding:var(--s9); }
-  .band .pair { grid-template-columns:1fr; gap:var(--s6); }
+  .band-note { font:400 var(--fs-xl)/1.4 var(--display); color:var(--band-ink); max-width:22ch; }
   .section { padding-top:var(--s10); }
   .journey { grid-template-columns:repeat(6,1fr); gap:var(--s4); }
   .journey li { grid-template-columns:1fr; align-items:start; gap:0; padding:0; }
@@ -188,7 +189,7 @@ footer { padding:var(--s8) 0; font-size:var(--fs-sm); display:flex; flex-wrap:wr
   .journey h3 { margin-top:var(--s4); }
   .folders { grid-template-columns:1.4fr 1fr; align-items:start; gap:var(--s8) var(--s6); }
   .skills { grid-template-columns:repeat(3,1fr); gap:var(--s7); }
-  .seals { grid-template-columns:repeat(2,1fr); }
+  .seals { grid-template-columns:repeat(3,1fr); }
   .seals .seal:first-child { grid-column:auto; }
   .contact { padding:var(--s9); }
 }
