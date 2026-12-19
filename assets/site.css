@@ -135,6 +135,12 @@ footer a { display:inline-flex; align-items:center; min-height:var(--target); }
 .tools li { padding:var(--s1) var(--s3); border-radius:var(--pill); background:var(--surface-2); color:var(--ink); font:600 var(--fs-xs)/1.6 var(--sans); }
 .award { display:flex; gap:var(--s3); align-items:flex-start; margin:var(--s5) 0 var(--s2); padding:var(--s4); border-radius:var(--radius-sm); background:var(--accent-bg); color:var(--ink); font-size:var(--fs-sm); max-width:none; }
 .award svg { width:var(--icon-lg); height:var(--icon-lg); flex:none; color:var(--accent); }
+.quote { margin:var(--s5) 0 0; padding:var(--s5); border-radius:var(--radius-sm); background:var(--brand-soft); }
+.quote blockquote { margin:0; }
+.quote p { color:var(--ink); font:italic 400 var(--fs-lg)/1.5 var(--display); max-width:none; }
+.quote p::before { content:"\201C"; } .quote p::after { content:"\201D"; }
+.quote figcaption { margin-top:var(--s3); font-size:var(--fs-sm); color:var(--soft); }
+.quote figcaption b { color:var(--ink); font-weight:700; }
 .earlier { display:grid; gap:var(--s7); }
 
 /* ===== Skills ===== */
